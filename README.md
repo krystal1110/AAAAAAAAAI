@@ -1,6 +1,6 @@
-# AI Learning Lab
+# AI 学习笔记
 
-一个用 VitePress 搭建的 AI 学习文档站，用来记录 LLM、Agent、RAG、Prompt、论文和 AI 工具链的学习路线、笔记与实验。
+一个用 VitePress 搭建的 AI 学习文档站。首页会根据 `docs/` 下的一级目录生成分类卡片，适合边学习边细分目录。
 
 ## 本地开发
 
@@ -33,11 +33,23 @@ npm run docs:preview
 npm run verify:structure
 npm run verify:content
 npm run verify:theme
+npm run generate:directories
 npx playwright install chromium
 npm run test:e2e
 ```
 
 Playwright 会在 desktop 和 mobile 视口检查首页，并输出截图到测试结果目录。
+
+## 新增分类
+
+在 `docs/` 下新建一级目录，并添加 `index.md`：
+
+```text
+docs/superpowers/index.md
+docs/my-new-topic/index.md
+```
+
+运行 `npm run generate:directories` 后，首页和侧边栏会读取这些目录。
 
 ## 发布
 

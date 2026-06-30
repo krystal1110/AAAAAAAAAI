@@ -1,47 +1,35 @@
 import { defineConfig } from 'vitepress'
+import { readFileSync } from 'node:fs'
 
 const base = process.env.VITEPRESS_BASE ?? (process.env.NODE_ENV === 'production' ? '/AAAAAAAAAI/' : '/')
+const directories = JSON.parse(readFileSync(new URL('./generated/directories.json', import.meta.url), 'utf8')) as Array<{
+  slug: string
+  title: string
+}>
 
 export default defineConfig({
-  title: 'AI Learning Lab',
-  description: '记录我学习 LLM、Agent、RAG、Prompt、论文和 AI 工具链的路线、笔记与实验。',
+  title: 'AI 学习笔记',
+  description: '按 GitHub 仓库目录整理 AI 学习材料。',
   lang: 'zh-CN',
   base,
   cleanUrls: true,
   lastUpdated: true,
-  srcExclude: ['superpowers/**'],
   themeConfig: {
-    siteTitle: 'AI Learning Lab',
+    siteTitle: 'AI 学习笔记',
     search: { provider: 'local' },
     nav: [
-      { text: '开始学习', link: '/start-here/' },
-      { text: '主题', link: '/llm/' },
+      { text: '目录', link: '/' },
+      { text: 'Superpowers', link: '/superpowers/' },
       { text: '日志', link: '/logs/' }
     ],
     sidebar: {
       '/': [
         {
-          text: '起点',
-          items: [
-            { text: '学习路线', link: '/start-here/' }
-          ]
-        },
-        {
-          text: '核心主题',
-          items: [
-            { text: 'LLM 基础', link: '/llm/' },
-            { text: 'Prompt Engineering', link: '/prompt/' },
-            { text: 'Agent 工作流', link: '/agents/' },
-            { text: 'RAG 知识库', link: '/rag/' }
-          ]
-        },
-        {
-          text: '阅读与实践',
-          items: [
-            { text: '论文阅读', link: '/papers/' },
-            { text: '工具链记录', link: '/tools/' },
-            { text: '学习日志', link: '/logs/' }
-          ]
+          text: '仓库目录',
+          items: directories.map((entry) => ({
+            text: entry.title,
+            link: `/${entry.slug}/`
+          }))
         }
       ]
     },

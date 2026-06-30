@@ -13,8 +13,10 @@ function read(path) {
 
 const themeEntry = read('docs/.vitepress/theme/index.ts')
 assert(themeEntry.includes("import DefaultTheme from 'vitepress/theme'"), 'theme imports VitePress default theme')
+assert(themeEntry.includes("import DirectoryHome from './components/DirectoryHome.vue'"), 'theme imports the directory home component')
 assert(themeEntry.includes("import './custom.css'"), 'theme imports custom CSS')
-assert(themeEntry.includes('export default DefaultTheme'), 'theme exports the default theme')
+assert(themeEntry.includes('extends: DefaultTheme'), 'theme extends the default theme')
+assert(themeEntry.includes("app.component('DirectoryHome', DirectoryHome)"), 'theme registers the directory home component')
 
 const css = read('docs/.vitepress/theme/custom.css')
 const tokens = [
