@@ -1,0 +1,19 @@
+{
+  "name": "aaaaaaaaai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "verify:structure": "node scripts/verify-site-structure.mjs",
+    "verify:content": "node scripts/verify-content.mjs",
+    "verify:theme": "node scripts/verify-theme.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "vitepress": "^1.6.4"
+  }
+}
