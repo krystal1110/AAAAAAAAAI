@@ -998,7 +998,7 @@ body {
 .hero-panel h1 {
   margin: 24px 0 18px;
   color: var(--lab-ink);
-  font-size: clamp(48px, 8vw, 84px);
+  font-size: 84px;
   line-height: 0.96;
   font-weight: 1000;
   letter-spacing: 0;
