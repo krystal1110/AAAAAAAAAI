@@ -1371,6 +1371,9 @@ export default defineConfig({
   testDir: './tests',
   outputDir: './test-results',
   reporter: [['list']],
+  use: {
+    baseURL: 'http://127.0.0.1:5173/'
+  },
   webServer: {
     command: 'npm run docs:dev -- --host 127.0.0.1',
     url: 'http://127.0.0.1:5173/',
@@ -1389,6 +1392,7 @@ export default defineConfig({
       name: 'mobile',
       use: {
         ...devices['iPhone 15'],
+        browserName: 'chromium',
         viewport: { width: 393, height: 852 }
       }
     }
@@ -1411,8 +1415,9 @@ test.describe('AI Learning Lab homepage', () => {
     await expect(page.getByText('记录我学习 LLM、Agent、RAG、Prompt、论文和 AI 工具链的路线、笔记与实验。')).toBeVisible()
     await expect(page.locator('.hero-board')).toBeVisible()
     await expect(page.locator('.topic-card')).toHaveCount(6)
-    await expect(page.getByRole('link', { name: '开始学习' })).toHaveAttribute('href', 'start-here/')
-    await expect(page.getByRole('link', { name: '查看日志' })).toHaveAttribute('href', 'logs/')
+    const heroActions = page.locator('.hero-actions')
+    await expect(heroActions.getByRole('link', { name: '开始学习' })).toHaveAttribute('href', 'start-here/')
+    await expect(heroActions.getByRole('link', { name: '查看日志' })).toHaveAttribute('href', 'logs/')
 
     const hasNoHorizontalOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)
     expect(hasNoHorizontalOverflow).toBe(true)

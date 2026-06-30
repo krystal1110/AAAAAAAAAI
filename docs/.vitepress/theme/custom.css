@@ -139,6 +139,17 @@ body {
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
+.vp-doc a.lab-button,
+.vp-doc a.topic-card,
+.vp-doc .log-strip a {
+  color: var(--lab-ink);
+  text-decoration: none;
+}
+
+.vp-doc a.lab-button.primary {
+  color: white;
+}
+
 .lab-button:hover,
 .topic-card:hover,
 .board-card:hover,
@@ -222,6 +233,15 @@ body {
   text-decoration: none;
   box-shadow: 6px 6px 0 var(--lab-shadow);
   transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.topic-card,
+.topic-card:hover,
+.topic-card h2,
+.topic-card p,
+.topic-card span {
+  color: var(--lab-ink);
+  text-decoration: none;
 }
 
 .topic-card span {
