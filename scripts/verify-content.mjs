@@ -18,7 +18,11 @@ assert(!homepage.includes('AI Learning Lab'), 'homepage no longer uses AI Learni
 
 const requiredPages = [
   ['docs/404.md', '页面走丢了'],
-  ['docs/superpowers/index.md', 'Superpowers 学习']
+  ['docs/superpowers/index.md', 'Superpowers 学习'],
+  ['docs/superpowers/brainstorming.md', 'Brainstorming：先把需求想清楚'],
+  ['docs/superpowers/test-driven-development.md', 'TDD：先写会失败的测试'],
+  ['docs/superpowers/systematic-debugging.md', 'Systematic Debugging：先找根因'],
+  ['docs/superpowers/verification-before-completion.md', 'Verification：先验证再收尾']
 ]
 
 for (const [path, heading] of requiredPages) {
@@ -29,6 +33,13 @@ for (const [path, heading] of requiredPages) {
 const notFound = read('docs/404.md')
 assert(notFound.includes('[Superpowers](/superpowers/)'), '404 page links to the remaining superpowers category')
 assert(!notFound.includes('/start-here/'), '404 page does not link to removed categories')
+
+const superpowers = read('docs/superpowers/index.md')
+assert(superpowers.includes('class="post-list"'), 'superpowers category renders a blog-style article list')
+assert(superpowers.includes('Brainstorming：先把需求想清楚'), 'superpowers category links the brainstorming article')
+assert(superpowers.includes('TDD：先写会失败的测试'), 'superpowers category links the TDD article')
+assert(superpowers.includes('Systematic Debugging：先找根因'), 'superpowers category links the debugging article')
+assert(superpowers.includes('Verification：先验证再收尾'), 'superpowers category links the verification article')
 
 const generatedText = read('docs/.vitepress/generated/directories.json')
 try {

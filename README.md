@@ -1,6 +1,6 @@
 # AI 学习笔记
 
-一个用 VitePress 搭建的 AI 学习文档站。目前只保留 `docs/superpowers/` 一个公开分类，首页会根据 `docs/` 下的一级目录生成分类卡片。
+一个用 VitePress 搭建的 AI 学习博客。目前只保留 `Superpowers` 一个公开分类，分类下面按文章沉淀 AI 工作流学习笔记。
 
 ## 本地开发
 
@@ -40,15 +40,19 @@ npm run test:e2e
 
 Playwright 会在 desktop 和 mobile 视口检查首页，并输出截图到测试结果目录。
 
-## 分类
+## 内容结构
 
-现在先只保留一个公开分类：
+现在先只保留一个公开分类，分类页负责列出文章：
 
 ```text
 docs/superpowers/index.md
+docs/superpowers/brainstorming.md
+docs/superpowers/test-driven-development.md
+docs/superpowers/systematic-debugging.md
+docs/superpowers/verification-before-completion.md
 ```
 
-后续如果需要拆得更细，再在 `docs/` 下新增一级目录并运行 `npm run generate:directories`，首页和侧边栏会自动读取。
+后续新增 Superpowers 文章时，继续放在 `docs/superpowers/` 下，并在 `docs/superpowers/index.md` 的文章列表里加一张卡片。
 
 ## 发布
 

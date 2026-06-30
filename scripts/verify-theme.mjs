@@ -44,8 +44,8 @@ const requiredSelectors = [
   '.board-card',
   '.topic-grid',
   '.topic-card',
-  '.log-strip',
-  '.note-method'
+  '.post-list',
+  '.post-card'
 ]
 
 for (const selector of requiredSelectors) {

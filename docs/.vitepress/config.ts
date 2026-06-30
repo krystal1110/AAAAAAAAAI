@@ -9,7 +9,7 @@ const directories = JSON.parse(readFileSync(new URL('./generated/directories.jso
 
 export default defineConfig({
   title: 'AI 学习笔记',
-  description: '按 GitHub 仓库目录整理 AI 学习材料。',
+  description: '像博客一样记录 AI 学习过程。',
   lang: 'zh-CN',
   base,
   cleanUrls: true,
@@ -18,13 +18,25 @@ export default defineConfig({
     siteTitle: 'AI 学习笔记',
     search: { provider: 'local' },
     nav: [
-      { text: '目录', link: '/' },
+      { text: '首页', link: '/' },
       { text: 'Superpowers', link: '/superpowers/' }
     ],
     sidebar: {
+      '/superpowers/': [
+        {
+          text: 'Superpowers',
+          items: [
+            { text: '分类首页', link: '/superpowers/' },
+            { text: 'Brainstorming', link: '/superpowers/brainstorming' },
+            { text: 'TDD', link: '/superpowers/test-driven-development' },
+            { text: 'Systematic Debugging', link: '/superpowers/systematic-debugging' },
+            { text: 'Verification', link: '/superpowers/verification-before-completion' }
+          ]
+        }
+      ],
       '/': [
         {
-          text: '仓库目录',
+          text: '分类',
           items: directories.map((entry) => ({
             text: entry.title,
             link: `/${entry.slug}/`

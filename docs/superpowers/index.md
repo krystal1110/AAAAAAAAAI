@@ -1,16 +1,28 @@
 # Superpowers 学习
 
-记录我学习和使用 Superpowers 工作流的过程，包括 brainstorming、writing-plans、TDD、debugging、verification 等技能的理解、适用场景和复盘。
+这是 Superpowers 分类页。每一篇文章记录一个 skill 的理解、触发场景、实践笔记和复盘。
 
-## 当前会记录的内容
+<div class="post-list" aria-label="Superpowers 文章">
+  <a class="post-card" href="./brainstorming">
+    <span class="post-meta">Skill / requirements</span>
+    <h2>Brainstorming：先把需求想清楚</h2>
+    <p>记录为什么先澄清目标、范围和成功标准，再进入实现会更稳。</p>
+  </a>
+  <a class="post-card" href="./test-driven-development">
+    <span class="post-meta">Skill / implementation</span>
+    <h2>TDD：先写会失败的测试</h2>
+    <p>记录 Red-Green-Refactor 怎么帮助我把需求落成可验证的行为。</p>
+  </a>
+  <a class="post-card" href="./systematic-debugging">
+    <span class="post-meta">Skill / debugging</span>
+    <h2>Systematic Debugging：先找根因</h2>
+    <p>记录遇到失败时如何先复现、读错误、追数据流，而不是猜。</p>
+  </a>
+  <a class="post-card" href="./verification-before-completion">
+    <span class="post-meta">Skill / finishing</span>
+    <h2>Verification：先验证再收尾</h2>
+    <p>记录为什么完成前要用新鲜的命令输出证明构建、测试和页面都对。</p>
+  </a>
+</div>
 
-- 每个 skill 解决什么问题。
-- 什么时候应该触发它。
-- 它和日常 AI coding 工作流怎么配合。
-- 哪些地方会让流程变慢，哪些地方真的提高质量。
-
-## 第一条笔记
-
-问题：为什么一开始就需要 brainstorming？
-
-结论：当需求还没有被清楚表达时，先把目标、范围和信息架构说清楚，通常比直接写代码更省时间。
+后面新增文章时，继续放在这个分类里就好。

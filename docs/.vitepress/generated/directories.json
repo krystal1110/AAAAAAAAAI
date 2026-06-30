@@ -2,7 +2,7 @@
   {
     "slug": "superpowers",
     "title": "Superpowers 学习",
-    "description": "记录我学习和使用 Superpowers 工作流的过程，包括 brainstorming、writing-plans、TDD、debugging、verification 等技能的理解、适用场景和复盘。",
+    "description": "这是 Superpowers 分类页。每一篇文章记录一个 skill 的理解、触发场景、实践笔记和复盘。",
     "href": "superpowers/",
     "accent": "red",
     "index": "01"
