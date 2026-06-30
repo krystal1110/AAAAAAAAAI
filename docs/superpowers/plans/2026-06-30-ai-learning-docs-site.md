@@ -135,8 +135,8 @@ const config = readText('docs/.vitepress/config.ts')
 assert(config.includes("const base = process.env.VITEPRESS_BASE ?? (process.env.NODE_ENV === 'production' ? '/AAAAAAAAAI/' : '/')"), 'config sets local and production base paths')
 assert(config.includes("srcExclude: ['superpowers/**']"), 'config excludes docs/superpowers from public site')
 assert(config.includes("search: { provider: 'local' }"), 'config enables local search')
-assert(config.includes("link: '/docs/start-here/'"), 'config links the start-here section')
-assert(config.includes("link: '/docs/logs/'"), 'config links the logs section')
+assert(config.includes("link: '/start-here/'"), 'config links the start-here section')
+assert(config.includes("link: '/logs/'"), 'config links the logs section')
 
 const workflow = readText('.github/workflows/deploy.yml')
 assert(workflow.includes('actions/configure-pages@v5'), 'workflow configures GitHub Pages')
@@ -228,33 +228,33 @@ export default defineConfig({
     siteTitle: 'AI Learning Lab',
     search: { provider: 'local' },
     nav: [
-      { text: '开始学习', link: '/docs/start-here/' },
-      { text: '主题', link: '/docs/llm/' },
-      { text: '日志', link: '/docs/logs/' }
+      { text: '开始学习', link: '/start-here/' },
+      { text: '主题', link: '/llm/' },
+      { text: '日志', link: '/logs/' }
     ],
     sidebar: {
-      '/docs/': [
+      '/': [
         {
           text: '起点',
           items: [
-            { text: '学习路线', link: '/docs/start-here/' }
+            { text: '学习路线', link: '/start-here/' }
           ]
         },
         {
           text: '核心主题',
           items: [
-            { text: 'LLM 基础', link: '/docs/llm/' },
-            { text: 'Prompt Engineering', link: '/docs/prompt/' },
-            { text: 'Agent 工作流', link: '/docs/agents/' },
-            { text: 'RAG 知识库', link: '/docs/rag/' }
+            { text: 'LLM 基础', link: '/llm/' },
+            { text: 'Prompt Engineering', link: '/prompt/' },
+            { text: 'Agent 工作流', link: '/agents/' },
+            { text: 'RAG 知识库', link: '/rag/' }
           ]
         },
         {
           text: '阅读与实践',
           items: [
-            { text: '论文阅读', link: '/docs/papers/' },
-            { text: '工具链记录', link: '/docs/tools/' },
-            { text: '学习日志', link: '/docs/logs/' }
+            { text: '论文阅读', link: '/papers/' },
+            { text: '工具链记录', link: '/tools/' },
+            { text: '学习日志', link: '/logs/' }
           ]
         }
       ]
@@ -415,8 +415,8 @@ assert(homepage.includes('AI Learning Lab'), 'homepage includes the site title')
 assert(homepage.includes('记录我学习 LLM、Agent、RAG、Prompt、论文和 AI 工具链的路线、笔记与实验。'), 'homepage includes the approved summary')
 assert(homepage.includes('class="home-lab"'), 'homepage exposes the home-lab layout hook')
 assert(homepage.includes('class="hero-board"'), 'homepage includes the learning board')
-assert(homepage.includes('href="/docs/start-here/"'), 'homepage links to start-here')
-assert(homepage.includes('href="/docs/logs/"'), 'homepage links to logs')
+assert(homepage.includes('href="start-here/"'), 'homepage links to start-here')
+assert(homepage.includes('href="logs/"'), 'homepage links to logs')
 
 const requiredPages = [
   ['docs/404.md', '页面走丢了'],
@@ -436,12 +436,12 @@ for (const [path, heading] of requiredPages) {
 }
 
 const sectionLinks = [
-  '/docs/llm/',
-  '/docs/prompt/',
-  '/docs/agents/',
-  '/docs/rag/',
-  '/docs/papers/',
-  '/docs/tools/'
+  'llm/',
+  'prompt/',
+  'agents/',
+  'rag/',
+  'papers/',
+  'tools/'
 ]
 
 for (const link of sectionLinks) {
@@ -483,8 +483,8 @@ title: AI Learning Lab
     <h1>AI Learning Lab</h1>
     <p class="lead">记录我学习 LLM、Agent、RAG、Prompt、论文和 AI 工具链的路线、笔记与实验。</p>
     <div class="hero-actions">
-      <a class="lab-button primary" href="/docs/start-here/">开始学习</a>
-      <a class="lab-button secondary" href="/docs/logs/">查看日志</a>
+      <a class="lab-button primary" href="start-here/">开始学习</a>
+      <a class="lab-button secondary" href="logs/">查看日志</a>
     </div>
   </div>
 
@@ -508,32 +508,32 @@ title: AI Learning Lab
 </section>
 
 <section class="topic-grid" aria-label="学习主题">
-  <a class="topic-card red" href="/docs/llm/">
+  <a class="topic-card red" href="llm/">
     <span>01</span>
     <h2>LLM 基础</h2>
     <p>模型结构、推理、微调、评估。</p>
   </a>
-  <a class="topic-card yellow" href="/docs/prompt/">
+  <a class="topic-card yellow" href="prompt/">
     <span>02</span>
     <h2>Prompt</h2>
     <p>提示词模式、模板与复盘。</p>
   </a>
-  <a class="topic-card mint" href="/docs/agents/">
+  <a class="topic-card mint" href="agents/">
     <span>03</span>
     <h2>Agent</h2>
     <p>规划、工具调用、记忆与工作流。</p>
   </a>
-  <a class="topic-card blue" href="/docs/rag/">
+  <a class="topic-card blue" href="rag/">
     <span>04</span>
     <h2>RAG</h2>
     <p>检索、切分、向量、重排与评测。</p>
   </a>
-  <a class="topic-card purple" href="/docs/papers/">
+  <a class="topic-card purple" href="papers/">
     <span>05</span>
     <h2>论文阅读</h2>
     <p>问题、方法、结果和个人 takeaway。</p>
   </a>
-  <a class="topic-card paper" href="/docs/tools/">
+  <a class="topic-card paper" href="tools/">
     <span>06</span>
     <h2>工具链</h2>
     <p>CLI、IDE、自动化与开发环境记录。</p>
@@ -545,8 +545,8 @@ title: AI Learning Lab
     <p class="section-kicker">Learning log</p>
     <h2>最近记录</h2>
   </div>
-  <a href="/docs/logs/"><strong>2026-06-30</strong><span>搭建 AI 学习文档站的第一版结构。</span></a>
-  <a href="/docs/start-here/"><strong>Start here</strong><span>从路线图开始补齐学习地图。</span></a>
+  <a href="logs/"><strong>2026-06-30</strong><span>搭建 AI 学习文档站的第一版结构。</span></a>
+  <a href="start-here/"><strong>Start here</strong><span>从路线图开始补齐学习地图。</span></a>
 </section>
 
 <section class="note-method">
@@ -570,7 +570,7 @@ Create `docs/404.md`:
 
 这个链接还没有对应的学习笔记。
 
-回到 [首页](/) 或从 [AI 学习路线](/docs/start-here/) 继续浏览。
+回到 [首页](/) 或从 [AI 学习路线](/start-here/) 继续浏览。
 ```
 
 - [ ] **Step 5: Create section pages**
@@ -1411,8 +1411,8 @@ test.describe('AI Learning Lab homepage', () => {
     await expect(page.getByText('记录我学习 LLM、Agent、RAG、Prompt、论文和 AI 工具链的路线、笔记与实验。')).toBeVisible()
     await expect(page.locator('.hero-board')).toBeVisible()
     await expect(page.locator('.topic-card')).toHaveCount(6)
-    await expect(page.getByRole('link', { name: '开始学习' })).toHaveAttribute('href', '/docs/start-here/')
-    await expect(page.getByRole('link', { name: '查看日志' })).toHaveAttribute('href', '/docs/logs/')
+    await expect(page.getByRole('link', { name: '开始学习' })).toHaveAttribute('href', 'start-here/')
+    await expect(page.getByRole('link', { name: '查看日志' })).toHaveAttribute('href', 'logs/')
 
     const hasNoHorizontalOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)
     expect(hasNoHorizontalOverflow).toBe(true)
@@ -1427,7 +1427,7 @@ test.describe('AI Learning Lab homepage', () => {
   test('opens a documentation section from the homepage', async ({ page }) => {
     await page.goto('/')
     await page.getByRole('link', { name: /LLM 基础/ }).click()
-    await expect(page).toHaveURL(/\/docs\/llm\//)
+    await expect(page).toHaveURL(/\/llm\//)
     await expect(page.getByRole('heading', { name: 'LLM 基础' })).toBeVisible()
   })
 })

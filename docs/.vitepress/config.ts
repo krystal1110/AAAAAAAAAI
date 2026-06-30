@@ -14,33 +14,33 @@ export default defineConfig({
     siteTitle: 'AI Learning Lab',
     search: { provider: 'local' },
     nav: [
-      { text: '开始学习', link: '/docs/start-here/' },
-      { text: '主题', link: '/docs/llm/' },
-      { text: '日志', link: '/docs/logs/' }
+      { text: '开始学习', link: '/start-here/' },
+      { text: '主题', link: '/llm/' },
+      { text: '日志', link: '/logs/' }
     ],
     sidebar: {
-      '/docs/': [
+      '/': [
         {
           text: '起点',
           items: [
-            { text: '学习路线', link: '/docs/start-here/' }
+            { text: '学习路线', link: '/start-here/' }
           ]
         },
         {
           text: '核心主题',
           items: [
-            { text: 'LLM 基础', link: '/docs/llm/' },
-            { text: 'Prompt Engineering', link: '/docs/prompt/' },
-            { text: 'Agent 工作流', link: '/docs/agents/' },
-            { text: 'RAG 知识库', link: '/docs/rag/' }
+            { text: 'LLM 基础', link: '/llm/' },
+            { text: 'Prompt Engineering', link: '/prompt/' },
+            { text: 'Agent 工作流', link: '/agents/' },
+            { text: 'RAG 知识库', link: '/rag/' }
           ]
         },
         {
           text: '阅读与实践',
           items: [
-            { text: '论文阅读', link: '/docs/papers/' },
-            { text: '工具链记录', link: '/docs/tools/' },
-            { text: '学习日志', link: '/docs/logs/' }
+            { text: '论文阅读', link: '/papers/' },
+            { text: '工具链记录', link: '/tools/' },
+            { text: '学习日志', link: '/logs/' }
           ]
         }
       ]
