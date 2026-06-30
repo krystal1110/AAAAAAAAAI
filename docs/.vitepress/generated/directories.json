@@ -1,74 +1,10 @@
 [
   {
-    "slug": "agents",
-    "title": "Agent 工作流",
-    "description": "记录 Agent 如何拆解任务、选择工具、保持状态和验证结果。",
-    "href": "agents/",
-    "accent": "red",
-    "index": "01"
-  },
-  {
-    "slug": "llm",
-    "title": "LLM 基础",
-    "description": "记录大模型的基础概念、推理机制、训练方式和评估方法。",
-    "href": "llm/",
-    "accent": "yellow",
-    "index": "02"
-  },
-  {
-    "slug": "logs",
-    "title": "学习日志",
-    "description": "按时间记录每天或每周的 AI 学习进展。",
-    "href": "logs/",
-    "accent": "mint",
-    "index": "03"
-  },
-  {
-    "slug": "papers",
-    "title": "论文阅读",
-    "description": "用统一结构记录论文：问题、方法、结果、局限和对我有用的 takeaway。",
-    "href": "papers/",
-    "accent": "blue",
-    "index": "04"
-  },
-  {
-    "slug": "prompt",
-    "title": "Prompt Engineering",
-    "description": "沉淀提示词结构、常用模式和复盘案例。",
-    "href": "prompt/",
-    "accent": "purple",
-    "index": "05"
-  },
-  {
-    "slug": "rag",
-    "title": "RAG 知识库",
-    "description": "记录检索增强生成的设计、实现和评估。",
-    "href": "rag/",
-    "accent": "paper",
-    "index": "06"
-  },
-  {
-    "slug": "start-here",
-    "title": "AI 学习路线",
-    "description": "这条路线用来记录我学习 AI 的主线：先理解 LLM 的基本能力，再整理 Prompt、Agent、RAG、论文阅读和工具链实践。",
-    "href": "start-here/",
-    "accent": "red",
-    "index": "07"
-  },
-  {
     "slug": "superpowers",
     "title": "Superpowers 学习",
     "description": "记录我学习和使用 Superpowers 工作流的过程，包括 brainstorming、writing-plans、TDD、debugging、verification 等技能的理解、适用场景和复盘。",
     "href": "superpowers/",
-    "accent": "yellow",
-    "index": "08"
-  },
-  {
-    "slug": "tools",
-    "title": "工具链记录",
-    "description": "记录 AI 开发工具、编辑器、CLI、自动化流程和个人工作流。",
-    "href": "tools/",
-    "accent": "mint",
-    "index": "09"
+    "accent": "red",
+    "index": "01"
   }
 ]

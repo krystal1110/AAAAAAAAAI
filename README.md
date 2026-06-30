@@ -1,6 +1,6 @@
 # AI 学习笔记
 
-一个用 VitePress 搭建的 AI 学习文档站。首页会根据 `docs/` 下的一级目录生成分类卡片，适合边学习边细分目录。
+一个用 VitePress 搭建的 AI 学习文档站。目前只保留 `docs/superpowers/` 一个公开分类，首页会根据 `docs/` 下的一级目录生成分类卡片。
 
 ## 本地开发
 
@@ -40,16 +40,15 @@ npm run test:e2e
 
 Playwright 会在 desktop 和 mobile 视口检查首页，并输出截图到测试结果目录。
 
-## 新增分类
+## 分类
 
-在 `docs/` 下新建一级目录，并添加 `index.md`：
+现在先只保留一个公开分类：
 
 ```text
 docs/superpowers/index.md
-docs/my-new-topic/index.md
 ```
 
-运行 `npm run generate:directories` 后，首页和侧边栏会读取这些目录。
+后续如果需要拆得更细，再在 `docs/` 下新增一级目录并运行 `npm run generate:directories`，首页和侧边栏会自动读取。
 
 ## 发布
 

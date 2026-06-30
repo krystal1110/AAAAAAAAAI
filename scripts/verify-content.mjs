@@ -18,15 +18,7 @@ assert(!homepage.includes('AI Learning Lab'), 'homepage no longer uses AI Learni
 
 const requiredPages = [
   ['docs/404.md', '页面走丢了'],
-  ['docs/superpowers/index.md', 'Superpowers 学习'],
-  ['docs/start-here/index.md', 'AI 学习路线'],
-  ['docs/llm/index.md', 'LLM 基础'],
-  ['docs/prompt/index.md', 'Prompt Engineering'],
-  ['docs/agents/index.md', 'Agent 工作流'],
-  ['docs/rag/index.md', 'RAG 知识库'],
-  ['docs/papers/index.md', '论文阅读'],
-  ['docs/tools/index.md', '工具链记录'],
-  ['docs/logs/index.md', '学习日志']
+  ['docs/superpowers/index.md', 'Superpowers 学习']
 ]
 
 for (const [path, heading] of requiredPages) {
@@ -34,14 +26,17 @@ for (const [path, heading] of requiredPages) {
   assert(text.includes(`# ${heading}`), `${path} includes heading "${heading}"`)
 }
 
+const notFound = read('docs/404.md')
+assert(notFound.includes('[Superpowers](/superpowers/)'), '404 page links to the remaining superpowers category')
+assert(!notFound.includes('/start-here/'), '404 page does not link to removed categories')
+
 const generatedText = read('docs/.vitepress/generated/directories.json')
 try {
   const directories = JSON.parse(generatedText)
   assert(Array.isArray(directories), 'generated directory index is an array')
+  assert(directories.length === 1, 'generated directory index only includes one public category')
   const slugs = directories.map((entry) => entry.slug)
-  for (const slug of ['superpowers', 'tools', 'logs']) {
-    assert(slugs.includes(slug), `generated directory index includes ${slug}`)
-  }
+  assert(slugs.length === 1 && slugs[0] === 'superpowers', 'generated directory index includes only superpowers')
   for (const entry of directories) {
     assert(entry.href === `${entry.slug}/`, `${entry.slug} uses a relative homepage href`)
   }

@@ -48,7 +48,7 @@ assert(config.includes("const base = process.env.VITEPRESS_BASE ?? (process.env.
 assert(config.includes("readFileSync(new URL('./generated/directories.json', import.meta.url), 'utf8')"), 'config reads generated directory metadata')
 assert(config.includes("search: { provider: 'local' }"), 'config enables local search')
 assert(config.includes("link: '/'"), 'config links the directory index')
-assert(config.includes("link: '/logs/'"), 'config links the logs section')
+assert(config.includes("link: '/superpowers/'"), 'config links the superpowers section')
 assert(readText('scripts/generate-directory-index.mjs').includes("const exclude = new Set(['.vitepress'])"), 'directory generator excludes VitePress internals')
 
 const workflow = readText('.github/workflows/deploy.yml')

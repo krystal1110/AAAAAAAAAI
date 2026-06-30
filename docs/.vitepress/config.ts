@@ -19,8 +19,7 @@ export default defineConfig({
     search: { provider: 'local' },
     nav: [
       { text: '目录', link: '/' },
-      { text: 'Superpowers', link: '/superpowers/' },
-      { text: '日志', link: '/logs/' }
+      { text: 'Superpowers', link: '/superpowers/' }
     ],
     sidebar: {
       '/': [

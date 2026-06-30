@@ -9,10 +9,9 @@ const featuredDirectories = directories.slice(0, 3)
     <div class="hero-panel">
       <p class="eyebrow"><span class="status-dot"></span>Repository index</p>
       <h1>AI 学习笔记</h1>
-      <p class="lead">按 GitHub 仓库目录整理 AI 学习材料。分类不用一次想清楚，目录怎么生长，首页就怎么呈现。</p>
+      <p class="lead">先把 AI 学习内容收拢到 Superpowers，一个入口慢慢长。等目录真的需要拆细，再让首页跟着仓库结构扩展。</p>
       <div class="hero-actions">
-        <a class="lab-button primary" href="start-here/">开始学习</a>
-        <a class="lab-button secondary" href="logs/">查看日志</a>
+        <a class="lab-button primary" href="superpowers/">查看 Superpowers</a>
       </div>
     </div>
 
@@ -41,20 +40,19 @@ const featuredDirectories = directories.slice(0, 3)
   <section class="log-strip">
     <div>
       <p class="section-kicker">Directory map</p>
-      <h2>按目录组织</h2>
+      <h2>先保留一个分类</h2>
     </div>
-    <a href="superpowers/"><strong>Superpowers</strong><span>把工作流、技能和使用心得单独沉淀。</span></a>
-    <a href="tools/"><strong>Tools</strong><span>记录 Codex、Cursor、CLI 和自动化工具链。</span></a>
+    <a href="superpowers/"><strong>Superpowers</strong><span>把工作流、技能和使用心得先集中沉淀。</span></a>
   </section>
 
   <section class="note-method">
     <p class="section-kicker">How it grows</p>
-    <h2>新增分类时，只需要新增一个目录</h2>
+    <h2>现在先少分类，写起来更轻</h2>
     <div class="method-grid">
-      <div><strong>目录</strong><span>在 docs 下新建一级目录。</span></div>
-      <div><strong>入口</strong><span>给目录加一个 index.md。</span></div>
-      <div><strong>标题</strong><span>首页会读取第一个一级标题。</span></div>
-      <div><strong>说明</strong><span>首页会读取标题后的第一段内容。</span></div>
+      <div><strong>入口</strong><span>目前只有 Superpowers。</span></div>
+      <div><strong>内容</strong><span>先记录技能、流程和复盘。</span></div>
+      <div><strong>扩展</strong><span>以后新增目录会自动出现。</span></div>
+      <div><strong>维护</strong><span>每个目录用 index.md 做入口。</span></div>
     </div>
   </section>
 </template>
