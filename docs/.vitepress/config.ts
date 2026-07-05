@@ -15,7 +15,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   themeConfig: {
-    siteTitle: 'AI 学习笔记',
+    siteTitle: false,
     search: { provider: 'local' },
     nav: [
       { text: '首页', link: '/' },

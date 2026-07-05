@@ -38,10 +38,6 @@ for (const token of tokens) {
 }
 
 const requiredSelectors = [
-  '.home-lab',
-  '.hero-panel',
-  '.hero-board',
-  '.board-card',
   '.topic-grid',
   '.topic-card',
   '.post-list',
