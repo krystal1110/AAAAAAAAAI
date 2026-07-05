@@ -47,7 +47,7 @@ const config = readText('docs/.vitepress/config.ts')
 assert(config.includes("const base = process.env.VITEPRESS_BASE ?? (process.env.NODE_ENV === 'production' ? '/AAAAAAAAAI/' : '/')"), 'config sets local and production base paths')
 assert(config.includes("readFileSync(new URL('./generated/directories.json', import.meta.url), 'utf8')"), 'config reads generated directory metadata')
 assert(config.includes("search: { provider: 'local' }"), 'config enables local search')
-assert(config.includes("link: '/'"), 'config links the directory index')
+assert(config.includes("siteTitle: '首页'"), 'config uses the site title as the home link')
 assert(config.includes("link: '/superpowers/'"), 'config links the superpowers section')
 assert(readText('scripts/generate-directory-index.mjs').includes("const exclude = new Set(['.vitepress'])"), 'directory generator excludes VitePress internals')
 

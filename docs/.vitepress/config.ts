@@ -15,10 +15,9 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   themeConfig: {
-    siteTitle: false,
+    siteTitle: '首页',
     search: { provider: 'local' },
     nav: [
-      { text: '首页', link: '/' },
       { text: 'Superpowers', link: '/superpowers/' }
     ],
     sidebar: {

@@ -6,6 +6,7 @@ test.describe('AI 学习笔记 homepage', () => {
 
     await expect(page.getByRole('heading', { name: 'AI 学习笔记' })).toHaveCount(0)
     await expect(page.getByText('AI 学习笔记')).toHaveCount(0)
+    await expect(page.locator('.VPNavBarTitle').getByText('首页')).toBeVisible()
     await expect(page.getByText('像博客一样记录 AI 学习过程')).toHaveCount(0)
     await expect(page.getByText('Learning blog')).toHaveCount(0)
     await expect(page.getByRole('link', { name: '进入 Superpowers' })).toHaveCount(0)
